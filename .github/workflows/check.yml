@@ -17,4 +17,5 @@ jobs:
           HOMEBREW_NO_AUTO_UPDATE: 1
         run: |
           brew tap --custom-remote ieasybooks/tap "$GITHUB_WORKSPACE"
+          if brew command trust >/dev/null 2>&1; then brew trust ieasybooks/tap; fi
           brew readall --os=all --arch=all ieasybooks/tap
