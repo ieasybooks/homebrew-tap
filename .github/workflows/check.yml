@@ -1,0 +1,20 @@
+name: Check formulas
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check Ruby syntax
+        run: for formula in Formula/*.rb; do ruby -c "$formula"; done
+      - name: Load all platform variants
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: 1
+        run: |
+          brew tap --custom-remote ieasybooks/tap "$GITHUB_WORKSPACE"
+          brew readall --os=all --arch=all ieasybooks/tap
