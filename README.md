@@ -1,7 +1,5 @@
 # ieasybooks Homebrew tap
 
-Private staging repository. These commands will work once this tap and the CLI releases are public.
-
 Install Faqieh on macOS or Linux (Intel/AMD and ARM64):
 
 ```sh
