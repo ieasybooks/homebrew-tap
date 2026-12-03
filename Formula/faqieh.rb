@@ -2,27 +2,27 @@
 class Faqieh < Formula
   desc "CLI for Faqieh public API"
   homepage "https://faqieh.com"
-  version "0.0.5"
+  version "0.0.6"
 
   on_macos do
     on_arm do
-      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.5/faqieh-darwin-arm64", using: :nounzip
-      sha256 "3d537cd59b44cca239721eca8e007f0c31f7c9eb1f32979eb5df3d220a63b3ee"
+      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.6/faqieh-darwin-arm64", using: :nounzip
+      sha256 "f5c5db603d3b6fefb9452265033a0526f5a0f03fc3f4e6c71d7f11b731b80eac"
     end
     on_intel do
-      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.5/faqieh-darwin-amd64", using: :nounzip
-      sha256 "020537772b193f6b469f81ed3104ddd6254fb632ddb71f1522cecaa5bd22487a"
+      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.6/faqieh-darwin-amd64", using: :nounzip
+      sha256 "d0035813328f74bef360302485d00d603698f22dd17988dec50d65033cc4c381"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.5/faqieh-linux-arm64", using: :nounzip
-      sha256 "96dd572b1404e14f6e565d1bec07ff5517563b39c63406a089660c51810019f2"
+      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.6/faqieh-linux-arm64", using: :nounzip
+      sha256 "9407797374cf847cb12b018ffb4e7dfd6acc663cc09e8a73a2509c3f7e4deeca"
     end
     on_intel do
-      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.5/faqieh-linux-amd64", using: :nounzip
-      sha256 "5c39fa3e8885dcd73f9605a03eef59b0e86bc435d465fdad59ebe40f4cd9a6e9"
+      url "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.6/faqieh-linux-amd64", using: :nounzip
+      sha256 "bb348fb00c592f25cf8a67b4b42a1b310924279a0db5c30a4ea568bfa494348d"
     end
   end
 
